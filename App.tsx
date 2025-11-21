@@ -218,7 +218,7 @@ const KeypadBtn = ({
   onActive: (v: boolean) => void 
 }) => (
   <button 
-    className="w-14 h-14 md:w-16 md:h-16 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center text-white active:bg-white/30 active:scale-95 transition-all touch-none select-none ring-1 ring-white/20"
+    className="w-14 h-14 md:w-16 md:h-16 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white active:bg-white/40 active:scale-90 transition-all touch-none select-none ring-1 ring-white/30 shadow-lg"
     onPointerDown={() => onActive(true)}
     onPointerUp={() => onActive(false)}
     onPointerLeave={() => onActive(false)}
@@ -553,7 +553,7 @@ const App = () => {
   };
 
   return (
-    <div className="w-full h-screen bg-slate-950 text-white relative overflow-hidden select-none">
+    <div className="w-full h-[100dvh] bg-slate-950 text-white relative overflow-hidden select-none touch-none">
       
       {/* Game Title & Controls HUD */}
       <div className="absolute top-6 left-6 z-10 flex flex-col items-start gap-4 pointer-events-none">
@@ -561,7 +561,8 @@ const App = () => {
            EAT THAT<br/>SATAY GORENG<br/>CIK KIAH
          </h1>
          
-         <div className="bg-black/30 backdrop-blur-2xl p-4 rounded-xl border border-white/10 space-y-2 shadow-2xl">
+         {/* Hidden on small screens as they use keypad */}
+         <div className="hidden md:block bg-black/30 backdrop-blur-2xl p-4 rounded-xl border border-white/10 space-y-2 shadow-2xl">
             <p className="font-bold text-white/80 mb-2 border-b border-white/10 pb-2 text-xs">CONTROLS (INVERTED)</p>
             <div className="grid grid-cols-2 gap-x-4 gap-y-1 text-xs text-white/70">
               <div className="flex items-center gap-2"><span className="w-5 h-5 flex items-center justify-center bg-white/10 rounded font-bold text-white">W</span> Fwd</div>
