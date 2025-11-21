@@ -1,0 +1,5 @@
+{
+  "name": "Satay Planet 3D",
+  "description": "A 3D Pac-Man inspired game on a spherical world. Collect the Satay packages, avoid the red ghosts, and navigate around trees.",
+  "requestFramePermissions": []
+}
